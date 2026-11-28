@@ -76,6 +76,7 @@ CATEGORY = {
     'KAARM-Spring-Conference': 'research',
     'Pain-To-Function-Paradigm-Shift': 'research',
     'Japan-NCGG-FR-IC-Index': 'research',
+    'VIVIFUN-AI-Exergame-Frailty-SPPB': 'research',
 
     'Frailty-Cognition-Delirium-Mental-Health': 'cognition',
     'Physical-Function-Aging-Cognition': 'cognition',

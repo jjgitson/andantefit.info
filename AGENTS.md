@@ -104,6 +104,11 @@ AndanteFit is a static HTML website (GitHub Pages) for a clinical hardware devic
 - **Language routing** is handled by `js/language-manager.js` on every page load — it reads the browser's `navigator.language` and redirects to `/ko/`, `/es/`, or `/jp/` paths. Do not break synchronous script loading in `<head>`.
 - **Navigation** is dynamically injected into `<div id="navigation-container">` by `js/navigation.js`. The navigation HTML is not in individual page files.
 - **CSS variables** are defined at the top of `css/style.css`. Use these instead of hardcoded colors or sizes.
+- **Bump the stylesheet version after editing `css/style.css`.** Every page links
+  `/css/style.css?v=YYYYMMDD`; GitHub Pages lets browsers cache CSS, so without a
+  new `v` returning visitors keep the old file and new markup shows unstyled.
+  Replace it everywhere in one go, e.g.
+  `grep -rl --include=*.html 'style.css?v=' . | xargs sed -i 's/style\.css?v=[0-9]*/style.css?v=YYYYMMDD/'`.
 - **Multilingual parity:** Any content change to an English page should have a corresponding change in `/ko/`, `/es/`, `/jp/` equivalents. Note that Japanese pages live under `/jp/` (not `/ja/`).
 - **Images** use `.webp` format where available for performance; PNG fallbacks exist.
 - **Token count meta tags** are included in key page `<head>` sections for AI agent context budgeting.

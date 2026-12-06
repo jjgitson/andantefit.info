@@ -65,6 +65,8 @@ def is_page(rel):
     if any(p in rel for p in SKIP_PATTERNS):
         return False
     src = open(os.path.join(ROOT, rel), encoding='utf-8').read(8192)
+    if re.search(r'<meta[^>]+name="robots"[^>]+content="[^"]*noindex', src, re.I):
+        return False                     # explicitly kept out of search
     m = re.search(r'rel="canonical"\s+href="([^"]+)"', src)
     if not m:
         return True                      # no canonical declared: treat as its own page

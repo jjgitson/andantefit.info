@@ -56,6 +56,24 @@ AndanteFit is a static HTML website (GitHub Pages) for a clinical hardware devic
   overwrites it. Titles are read from each article's own `<title>`, and
   `noindex` articles are skipped.
 
+  The same script writes the **related-reading blocks**
+  (`<!-- related-cases:begin -->` … `<!-- related-cases:end -->`, inserted just
+  above the footer include): every article lists up to four articles from its
+  own field, and the core pages (`sppb`, `sppb-test`, `frailty`, `validation`,
+  and the KO/JP-only topic pages) list the stems picked in `CORE_LINKS`. These
+  are the main internal links into the articles — without them an article is
+  reachable only from the index and the sitemap — so keep `CATEGORY` and
+  `CORE_LINKS` current. Write each `<title>` query-first (the term people
+  search, then the specifics); the visible `<h1>` can stay headline-style.
+
+  **React articles are pre-rendered.** About two dozen early articles render
+  their text from a `<script type="text/babel">` block. Their `#root` holds a
+  copy of the rendered markup between `<!-- prerender:begin -->` markers so the
+  text is in the page source; React replaces it on load. After editing the JSX
+  of one of them, run `node tools/prerender-react-articles.cjs` (see its header
+  for running it where unpkg.com is blocked). Escape `>`/`<` in JSX text as
+  `&gt;`/`&lt;` — a syntax error blanks the whole page.
+
   **Adding a case study — the whole procedure:**
 
   1. Create the article as `<locale>/case-studies/YYYY-MM-DD-Slug-XX.html`

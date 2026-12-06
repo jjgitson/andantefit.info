@@ -74,6 +74,11 @@ AndanteFit is a static HTML website (GitHub Pages) for a clinical hardware devic
   for running it where unpkg.com is blocked). Escape `>`/`<` in JSX text as
   `&gt;`/`&lt;` — a syntax error blanks the whole page.
 
+  **Share images.** KO articles without their own cover get a generated
+  1200×630 card in `ko/assets/og/` from `node tools/build-og-cards.cjs ko`
+  (headline, field label, date; see its header for the font). `og:image` must
+  be an absolute `https://andantefit.info/...` URL.
+
   **Adding a case study — the whole procedure:**
 
   1. Create the article as `<locale>/case-studies/YYYY-MM-DD-Slug-XX.html`

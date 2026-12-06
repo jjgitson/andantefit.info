@@ -83,6 +83,7 @@ CATEGORY = {
     'Sarcopenia-Dementia-Meta-Analysis': 'cognition',
     'Lecanemab-Physical-Frailty-SPPB': 'cognition',
     'ELSA-SPPB-Dementia-Risk': 'cognition',
+    'ELSA-SPPB-Chair-Stand-Mortality': 'research',
 
     'Heart-Failure-Cardiopulmonary-Rehab-SPPB': 'cardio',
     'ACC-Frailty-Cardiovascular-SPPB': 'cardio',
@@ -165,12 +166,12 @@ REL_CORE_N = 6
 # Core page -> slug stems to link, best first. A locale gets the first
 # REL_CORE_N that exist in it, topped up with its newest articles.
 CORE_LINKS = {
-    'sppb.html': ['ELSA-SPPB-Dementia-Risk', 'ARIC-SPPB-Atrial-Fibrillation',
+    'sppb.html': ['ELSA-SPPB-Chair-Stand-Mortality', 'ELSA-SPPB-Dementia-Risk', 'ARIC-SPPB-Atrial-Fibrillation',
                   'JProof-HF-Functional-Decline-ML-SPPB', 'Kidney-Transplant-SPPB-Screening',
                   'Lecanemab-Physical-Frailty-SPPB', 'Cholecystectomy-Biomarker-Burden-SPPB',
                   'ISHLT-Lung-Transplant-Frailty-SPPB', 'CKD-Frailty-Consensus-SPPB',
                   'Oncology-SPPB-AndanteFit', 'PRO-SPPB-Linking-Study'],
-    'sppb-test.html': ['Seoul-Home-Visit-Health-Frailty-Status', 'PGH-Colorectal-Surgery-SPPB',
+    'sppb-test.html': ['ELSA-SPPB-Chair-Stand-Mortality', 'Seoul-Home-Visit-Health-Frailty-Status', 'PGH-Colorectal-Surgery-SPPB',
                        'Maugeri-Pulmonary-Rehab-SPPB', 'Spain-SPPB-Screening',
                        'SPPB-Occupational-Health', 'Pyeongchang-Multicomponent-Frailty',
                        'SPPB-Utilization-Spain', 'SPPB-Community-Frailty-Management',

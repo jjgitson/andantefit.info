@@ -221,7 +221,7 @@
     document.querySelectorAll('a[data-dl]').forEach(function (a) {
       a.addEventListener('click', function () {
         if (typeof gtag === 'function') gtag('event', 'pdf_download', { item: 'sppb_result_interpretation', link_location: a.getAttribute('data-dl'), transport_type: 'beacon' });
-        try { fetch('https://script.google.com/macros/s/AKfycbxnbpT9QbkSRcH9w_mL7_dkpBnv4v_QgkkP5xfjEoF9hdKKU_nWvUeiPUyXbIZyc7YMBg/exec?action=hit&key=af_sppb_result_interpretation', { mode: 'no-cors', keepalive: true }); } catch (e) {}
+        try { fetch('https://script.google.com/macros/s/AKfycbzrK1Ui5UWp1c6F1tYgvpTx7kpUONXS2J6RKO4XRtZ63DKY6FwMuo9NZxx5weXpcoel1Q/exec?action=hit&key=af_sppb_result_interpretation', { mode: 'no-cors', keepalive: true }); } catch (e) {}
       });
     });
   </script>

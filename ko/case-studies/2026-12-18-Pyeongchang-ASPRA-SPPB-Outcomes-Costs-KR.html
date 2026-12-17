@@ -88,7 +88,7 @@
           <li><strong>1인당 누적 의료·요양 비용</strong>: 평균 약 2,590만 원 대 약 1,090만 원, 보정 비용 비 <strong>2.15배</strong></li>
           <li><strong>개입의 결과</strong>: 같은 지역의 24주 복합중재에서 SPPB 7.6점이 10.7점이 되었고, 누적 비용은 1인당 약 1,040만 원 낮았음</li>
         </ul>
-        <a class="dl-inline" href="/ko/assets/case-studies/2026-12-18-pyeongchang-aspra-sppb-outcomes-costs/SPPB_Result_Interpretation_KR.pdf?v=20261218" download="SPPB_결과해석_AndanteFit.pdf">SPPB 결과 해석지(PDF, 1쪽) 바로 받기 &darr;</a>
+        <a class="dl-inline" data-dl="summary" href="/ko/assets/case-studies/2026-12-18-pyeongchang-aspra-sppb-outcomes-costs/SPPB_Result_Interpretation_KR.pdf?v=20261218" download="SPPB_결과해석_AndanteFit.pdf">SPPB 결과 해석지(PDF, 1쪽) 바로 받기 &darr;</a>
       </div>
 
       <h2>어떤 연구인가</h2>
@@ -149,7 +149,7 @@
       <p>이 모든 쓰임은 1점의 차이를 믿을 수 있을 때 성립합니다. 검사자가 바뀌어도, 몇 달 뒤에 다시 재도 같은 방법으로 측정되어야 합니다.</p>
 
       <div class="dl-card" id="download">
-        <a class="dl-thumb" href="/ko/assets/case-studies/2026-12-18-pyeongchang-aspra-sppb-outcomes-costs/SPPB_Result_Interpretation_KR.pdf?v=20261218" download="SPPB_결과해석_AndanteFit.pdf" aria-label="SPPB 결과 해석지 PDF 내려받기">
+        <a class="dl-thumb" data-dl="card_image" href="/ko/assets/case-studies/2026-12-18-pyeongchang-aspra-sppb-outcomes-costs/SPPB_Result_Interpretation_KR.pdf?v=20261218" download="SPPB_결과해석_AndanteFit.pdf" aria-label="SPPB 결과 해석지 PDF 내려받기">
           <img src="/ko/assets/case-studies/2026-12-18-pyeongchang-aspra-sppb-outcomes-costs/sppb-result-interpretation-preview.webp?v=20261218" alt="SPPB 결과 해석지 미리보기. 점수 구간별 상태와 권고 방향, 1점의 의미, 구간별 위험 배수, 평창 복합중재의 비용 효과를 한 장에 정리한 A4 자료." width="1200" height="1698" loading="lazy" decoding="async">
           <span class="dl-badge">PDF &middot; A4 1쪽</span>
         </a>
@@ -163,7 +163,7 @@
             <li>구간별 사망·낙상·이동성 장애·심혈관 질환 위험</li>
             <li>평창 코호트와 복합중재의 비용 수치</li>
           </ul>
-          <a class="dl-btn" href="/ko/assets/case-studies/2026-12-18-pyeongchang-aspra-sppb-outcomes-costs/SPPB_Result_Interpretation_KR.pdf?v=20261218" download="SPPB_결과해석_AndanteFit.pdf">PDF 내려받기 &darr;</a>
+          <a class="dl-btn" data-dl="card_button" href="/ko/assets/case-studies/2026-12-18-pyeongchang-aspra-sppb-outcomes-costs/SPPB_Result_Interpretation_KR.pdf?v=20261218" download="SPPB_결과해석_AndanteFit.pdf">PDF 내려받기 &darr;</a>
           <span class="dl-note">A4 1쪽 &middot; 약 560KB &middot; 이미지를 눌러도 내려받을 수 있습니다</span>
         </div>
       </div>
@@ -217,5 +217,12 @@
 <div data-include="../../includes/footer.html"></div>
   <script src="../../js/main.js"></script>
   <script src="../../js/navigation.js"></script>
+  <script>
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.addEventListener('click', function () {
+        if (typeof gtag === 'function') gtag('event', 'pdf_download', { item: 'sppb_result_interpretation', link_location: a.getAttribute('data-dl'), transport_type: 'beacon' });
+      });
+    });
+  </script>
 </body>
 </html>

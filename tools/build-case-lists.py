@@ -85,6 +85,7 @@ CATEGORY = {
     'ELSA-SPPB-Dementia-Risk': 'cognition',
     'ELSA-SPPB-Chair-Stand-Mortality': 'research',
     'Pyeongchang-ASPRA-SPPB-Outcomes-Costs': 'research',
+    'Blood-PLAT-Sarcopenia-SPPB': 'research',
 
     'Heart-Failure-Cardiopulmonary-Rehab-SPPB': 'cardio',
     'ACC-Frailty-Cardiovascular-SPPB': 'cardio',
